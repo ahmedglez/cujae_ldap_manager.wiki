@@ -14,11 +14,11 @@ To get started with the Cujae LDAP Manager, please follow these steps:
 
 ## Table of Contents
 
-- [User Management](user-management.md)
-- [Group Management](group-management.md)
-- [API Documentation](api-documentation.md)
-- [Configuration Options](configuration-options.md)
-- [Deployment Guide](deployment-guide.md)
+- [User Management](User Management.md)
+- [Group Management](Group Management.md)
+- [API Documentation](Api Documentation.md)
+- [Configuration Options](Configuration Options.md)
+- [Deployment Guide](Deployment Guide.md)
 
 ## Contributing
 
